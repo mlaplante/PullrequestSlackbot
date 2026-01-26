@@ -1,0 +1,17 @@
+{
+  "name": "slackbot-pr-reviewer",
+  "version": "1.0.0",
+  "description": "Slack bot to monitor GitHub pull requests ready for review",
+  "main": "index.js",
+  "scripts": {
+    "dev": "vercel dev",
+    "deploy": "vercel --prod"
+  },
+  "keywords": ["slack", "github", "pull-requests", "bot"],
+  "author": "",
+  "license": "MIT",
+  "dependencies": {
+    "@octokit/rest": "^20.0.2",
+    "@slack/web-api": "^6.10.0"
+  }
+}
